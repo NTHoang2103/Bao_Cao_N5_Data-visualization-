@@ -396,14 +396,6 @@ Môn học: **Trực quan hóa Dữ liệu**
 
 ---
 
-## Liên hệ
-
-Nếu có câu hỏi hoặc góp ý, vui lòng liên hệ qua:
-- Email: [email của bạn]
-- GitHub Issues: [link repository]
-
----
-
 ## License
 
 Dự án này được phát triển cho mục đích học tập và nghiên cứu.
